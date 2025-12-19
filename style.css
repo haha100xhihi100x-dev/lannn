@@ -1,0 +1,98 @@
+/* Reset margin dan padding semua elemen */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* HEADER STYLING */
+
+/* Header container */
+.header {
+    display: flex;                      /* untuk layout horizontal */
+    justify-content: space-between;     /* judul kiri, link kanan */
+    align-items: center;                /* center secara vertikal */
+    padding: 15px 20px;                           /* jarak di dalam header */
+    background-color: #fff;                     /* warna background header */
+    border-bottom: 2px solid #810f0f; /* garis tipis abu-abu */
+    box-shadow: 0 2px 5px rgba(79, 18, 18, 0.1);   /* bayangan tipis */
+    position: relative;                            /* untuk positioning menu jika perlu */
+}
+
+/* ===== Menu Hamburger ===== */
+.menu {
+    display: flex;               /* fleksibel vertikal */
+    flex-direction: column;      /* tiga garis vertikal */
+    justify-content: space-between; 
+    width: 25px;
+    height: 20px;
+    cursor: pointer;             /* kursor pointer saat hover */
+}
+
+.menu span {
+    display: block;              /* menampilkan garis */
+    height: 3px;                 /* ketebalan garis */
+    background-color: #333;      /* warna garis */
+    border-radius: 2px;          /* ujung garis sedikit melengkung */
+}
+
+/* ===== Judul Header ===== */
+.title {
+    font-family: 'Lilita One', cursive; /* pakai font Lilita One */
+    font-size: 24px;                     /* ukuran font judul */
+    color: #242020;                         /* warna font */
+    position: absolute;
+    left: 20%;  /* geser sesuai keinginan */
+    top: 50%;    /* center vertikal */
+    transform: translateY(-50%); /* vertikal tetap center */               
+}
+
+/* ===== Link IG / TT ===== */
+.link-container {
+    display: flex;               /* membuat link IG & TT sejajar */
+    gap: 10px;               /* jarak antar link */
+    align-items: center;         /* vertikal center */
+    font-size: 19px;
+}
+
+/* IG Link */
+.ig-link {
+    font-family: 'Oswald', sans-serif; /* pakai font Oswald */
+    font-weight: bold;                  /* tebal */
+    color: #333;                        /* warna default */
+    margin-right: 10px;                 /* jarak dari TT */
+    text-decoration: none;   /* hilangkan garis bawah */
+    transition: color 0.3s;             /* animasi saat hover */
+}
+
+.ig-link:hover {
+    color: #e4405f;                     /* warna saat hover */
+}
+
+/* TT Link */
+.tt-link {
+    font-family: 'Oswald', sans-serif; /* pakai font Oswald */
+    font-weight: bold;                  /* tebal */
+    color: #333;                        /* warna default */
+    text-decoration: none;   /* hilangkan garis bawah */
+    transition: color 0.3s;             /* animasi saat hover */
+}
+
+.tt-link:hover {
+    color: #69c9d0;                     /* warna saat hover TT */
+}
+
+/* =======================
+   END HEADER STYLING
+======================= */
+
+
+/* ======
+   BODY
+========= */
+
+body {
+    background-color: #f5f5f5;  /* warna halaman */
+    font-family: 'Roboto', sans-serif; /* default font */
+    color: #242020;             /* warna teks default */
+}
